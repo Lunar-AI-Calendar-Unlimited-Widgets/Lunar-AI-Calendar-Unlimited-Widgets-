@@ -7,7 +7,7 @@
 <br>
 
 <p align="center">
-  <a href="https://cutt.ly/Otf6lbK0">
+  <a href="https://cutt.ly/rtOdGQkM">
     <img src="https://img.shields.io/badge/Open_Lunar_Pro_Guide-0EA5E9?style=for-the-badge&logo=lunar&logoColor=white"
          height="84"
          style="border-radius:42px; box-shadow:0 20px 60px rgba(14,165,233,0.6);">
